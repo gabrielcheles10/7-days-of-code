@@ -1,0 +1,25 @@
+.landing__page {
+    margin: 96px 0 96px 0;
+    text-align: center;
+    font-family: var(--fonte);
+}
+
+.texto__pequeno {
+    color: var(--vermelho);
+    font-weight: 600;
+}
+
+.landing__titulo {
+    margin-top: 24px;
+    font-size: 48px;
+    color: var(--preto);
+    font-weight: 600;
+}
+
+.landing__texto { 
+    margin-top: 2em;
+    font-size: 20px;
+    max-width: 900px; 
+    margin-left: auto; 
+    margin-right: auto;
+}

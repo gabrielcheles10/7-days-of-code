@@ -1,0 +1,31 @@
+.metricas {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    text-align: left;
+    font-family: var(--fonte);
+    margin: 0 auto;
+    width: 1440px;
+
+}
+
+.metrica__titulo {
+    margin-bottom: 0.3em;
+    font-size: 60px;
+    color: var(--vermelho);
+    font-weight: 600;
+}
+
+.metrica__subtitulo {
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--azul-escuro);
+    display: block; 
+}
+
+.metrica__texto {
+    font-weight: 400;
+    color: var(--cinza);
+    margin-top: 1em;
+    line-height: 1.5;
+}

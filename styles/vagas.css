@@ -1,0 +1,36 @@
+.vagas {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    font-family: var(--fonte);
+}
+
+.vaga__titulo {
+    font-size: 20px;
+    font-weight: 500;
+    color: var(--azul-escuro);
+    margin: 0 auto 32px 27.6em;
+}
+
+.vaga {
+    margin: 0 auto;
+    border: 1px solid var(--cinza-secundario);
+    border-radius: 16px;
+    padding: 24px 24px 28px 28px;
+    width: 768px;
+    box-sizing: border-box;
+    margin-bottom: 24px;
+}
+
+.titulo-vaga {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--azul-escuro);
+}
+
+.informacoes {
+    margin-top: 32px;
+    font-size: 16px;
+    font-weight: 500;
+    color : var(--cinza);
+}

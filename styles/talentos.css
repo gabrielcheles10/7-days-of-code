@@ -1,0 +1,39 @@
+.talentos {
+    margin-top: 192px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    font-family: var(--fonte);
+}
+
+.badge {
+    align-self: center;
+    color: var(--vermelho);
+    font-weight: 500;
+    font-size: 14px;
+    padding: 4px 12px;
+    background-color: #8E24240D; /* Vermelho com 5% de opacidade */
+    border-radius: 16px;
+}
+
+.talentos__titulo {
+    margin-top: 16px;
+    font-weight: 600;
+    font-size: 36px;
+    color: var(--azul-escuro);
+}
+
+.talentos__texto {
+    margin-top: 16px;
+    font-weight: 400;
+    font-size: 20px;
+    color: var(--cinza);
+}
+
+.talentos__imagem {
+    margin-top: 24px;
+    width: 75%;
+    align-self: center;
+    margin-bottom: 64px;
+}

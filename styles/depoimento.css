@@ -1,0 +1,47 @@
+.depoimento {
+    margin-top: 96px;
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    background-color: #8E24240D;
+    border-radius: 16px;
+    padding: 64px;
+    width: 1216px;
+    margin: 0 auto;
+    font-family: var(--fonte);
+}
+
+.depoimento__subtitulo {
+    margin: 64px 0 16px 0;
+    color: var(--vermelho);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.depoimento__titulo {
+    margin: 0 64px 32px 64px ;
+    font-size: 34px;
+    font-weight: 600;
+    line-height: 44px;
+    color: var(--azul-escuro);
+}
+
+.cliente__foto {
+    margin: 16px 0 16px 2em;
+    
+}
+
+.cliente__nome {
+    font-weight: 500;
+    color: var(--azul-escuro);
+    font-size: 16px;
+    margin-bottom: 4px;
+    margin-left: 1.3em;
+}
+
+.cliente__trabalho {
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--cinza);
+    margin-bottom: 64px;
+}

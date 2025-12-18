@@ -1,0 +1,23 @@
+@import url("styles/cabecalho.css");
+@import url("styles/landing.css");
+@import url("styles/metricas.css");
+@import url("styles/talentos.css");
+@import url("styles/vagas.css");
+@import url("styles/depoimento.css");
+@import url("styles/rodape.css");
+
+*{
+    margin: 0;
+}
+
+
+
+:root {
+    --branco: #FFFFFF;
+    --preto: black; 
+    --vermelho: #8E2424; 
+    --cinza: #667085;
+    --cinza-secundario: #EAECF0;
+    --fonte: Inter; 
+    --azul-escuro: #101828;
+}
